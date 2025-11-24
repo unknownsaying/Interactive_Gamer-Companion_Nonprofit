@@ -67,7 +67,7 @@ Redim X ^ 2 + Y ^ 2 = Z ^ 2
 
 End Function
 
-Module
+Module OpenGL && OpenCV
 function Coordinate
   Sub ARSCoordinate
       this.X = AffineCoordinate
